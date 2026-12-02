@@ -9,8 +9,11 @@ repositories {
     mavenCentral()
 }
 
+val kotestVersion = "6.2.7"
+
 dependencies {
-    testImplementation(kotlin("test"))
+    testImplementation("io.kotest:kotest-runner-junit5:$kotestVersion")
+    testImplementation("io.kotest:kotest-assertions-core:$kotestVersion")
 }
 
 kotlin {

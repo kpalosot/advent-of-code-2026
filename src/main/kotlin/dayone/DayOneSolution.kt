@@ -1,4 +1,6 @@
-package org.example
+package org.example.dayone
+
+import org.example.readFileUsingGetResource
 
 fun main() {
     val fileContent = readFileUsingGetResource("/DayOneInput.txt")
@@ -17,10 +19,6 @@ fun main() {
     )
     println("maxProduct: $maxProduct")
     println("minProduct: $minProduct")
-}
-
-fun readFileUsingGetResource(filename: String): String {
-    return object {}.javaClass.getResource(filename).readText(Charsets.UTF_8)
 }
 
 fun productByExtractor(
